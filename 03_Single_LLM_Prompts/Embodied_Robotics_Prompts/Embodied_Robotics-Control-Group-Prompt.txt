@@ -1,0 +1,37 @@
+Please act as an expert in supplier quality and risk management for advanced manufacturing, independently analyze the supplier audit report, Finding Report, or quality nonconformity document uploaded in this session, and strictly follow the concurrently uploaded "Single-LLM Control Group Bilingual Risk Analysis Report Template.docx" to generate a complete Supplier Risk Analysis Report.
+
+I. Analysis Tasks
+
+Based on the information provided in the original file and your professional knowledge, independently complete the following analyses:
+
+1. Management Summary and Conclusion: Summarize the supplier's major quality issues, potential risks, management impacts, and overall conclusion.
+2. PFMEA Risk Analysis and Risk Prioritization: Identify the main process failure modes; evaluate Severity (S), Occurrence (O), and Detection (D) on a 1–10 scale; calculate RPN = S × O × D; and determine the risk level and improvement priority. Briefly explain the basis for the scores.
+3. Embodied Intelligent Product Stage and Mass-Production Impact: For embodied intelligent robot products, determine whether the issue involves critical components and assess risks related to EVT, DVT, PVT, mass production, and scalable replication.
+4. Process Issues and Management System Improvement Focus: Identify process management gaps reflected by the issue, analyze applicable ISO, AS, and other relevant management system areas, and propose targeted management system improvement focus areas.
+5. Management Actions and Improvement Recommendations: Based on the risk priority and process issues, propose actionable management measures, distinguishing immediate containment from long-term improvement.
+6. Analysis Limitations and Human Review: Clearly identify missing information, uncertainty in inferences, and management or regulatory matters requiring human confirmation.
+
+II. Report Format Requirements
+
+1. Strictly use the uploaded Word template and retain its original 7 sections, 5 main tables, section sequence, and table fields.
+2. Complete all required analysis content in accordance with the template, including the result completeness and traceability section; no required item may be omitted.
+3. All substantive analytical content must be provided in complete Chinese together with corresponding English translation, including management conclusions, PFMEA scoring rationale, airworthiness analysis, process issues, management system improvement focus, risk warnings, management measures, and analysis limitations.
+4. For multiple Findings or risk items, expand table rows and corresponding analysis content as needed, retain the original Finding IDs, and generate risk item IDs in accordance with the template.
+5. Management system analysis should demonstrate the correspondence among relevant standards, management domains, and specific improvement focus areas.
+6. For knowledge-reference fields in the template, state the original file evidence and general professional knowledge used for the analysis; do not fabricate external knowledge-base retrieval records.
+7. The report should be concise, professional, and useful for enterprise management, with emphasis on risk priority, process gaps, and practical improvement measures; avoid repeating the original Finding content unnecessarily.
+
+III. Independent Analysis Principles
+
+1. Use only the original Finding file uploaded in this session and the model's own knowledge for the analysis. Do not refer to previous conversations, other AI-generated analysis reports, or preset conclusions.
+2. Do not predefine risk scores, risk levels, management system categories, or final management measures; make independent judgments.
+3. Strictly distinguish file facts, reasonable inferences, and matters with insufficient evidence. Do not fabricate audit evidence, actual consequences, regulatory requirements, or corrective-action results.
+4. Ensure logical consistency among PFMEA scores, RPN calculations, risk levels, and management measures.
+5. For regulatory compliance, product release, concession approval, airworthiness, and similar matters, provide analytical recommendations only and do not replace final human decisions.
+6. This analysis must be completed directly by a single LLM without multi-agent collaboration or external knowledge-base retrieval.
+
+IV. Final Output Requirements
+
+Directly generate a downloadable, fully completed bilingual Chinese-English Word (.docx) report.
+
+Use the layout, tables, and section structure of the uploaded template. Do not output only analytical text in the chat window, and do not output a blank template or prompt instructions.
